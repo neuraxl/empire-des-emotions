@@ -58,6 +58,9 @@ header{position:sticky;top:0;background:rgba(23,19,16,.92);backdrop-filter:blur(
 .btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold);margin-left:10px}
 .video-box{max-width:330px;margin:30px auto 0}
 .video-box iframe,.video-box video{width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:14px;background:#000}
+.video-row{display:flex;gap:24px;justify-content:center;align-items:flex-start;margin-top:30px}
+.video-row .video-box{flex:0 1 330px;margin:0}
+@media(max-width:760px){.video-row{flex-direction:column;align-items:center}}
 .video-cap{color:var(--muted);font-size:.88rem;margin-top:8px}
 section{padding:52px 0}
 h2{font-size:1.8rem;color:var(--gold2);margin-bottom:8px}
@@ -131,6 +134,7 @@ form button:hover{background:var(--gold2)}
     <br>
     <a class="btn" href="mailto:savardrjr@gmail.com?subject=%C3%89chantillon%20gratuit%2015%20secondes%20—%20L'Empire%20des%20%C3%A9motions&body=Nom%20du%20commerce%20%3A%0ASecteur%20%3A%0ACe%20que%20vous%20vendez%20%3A%0AVotre%20t%C3%A9l%C3%A9phone%20%3A">Demander mon échantillon gratuit de 15 s</a>
     <a class="btn ghost" href="#forfaits">Voir les forfaits</a>
+    <div class="video-row">
     <div class="video-box">
       <iframe src="https://www.youtube-nocookie.com/embed/ZqACCsAc_Tc" title="Le savoir-faire du studio — capsule Sav'art" loading="lazy" allowfullscreen></iframe>
       <div class="video-cap">Le savoir-faire du studio, en 40 secondes — une capsule de la série «&nbsp;La couleur du jour&nbsp;».</div>
@@ -140,6 +144,7 @@ form button:hover{background:var(--gold2)}
         <source src="demo-hommage-35-ans.mp4" type="video/mp4">
       </video>
       <div class="video-cap">Démo — Hommage : 35 ans au service du public, en 15 secondes. Dire merci à une femme qui a servi des générations de clients avec le sourire : voilà le genre d'émotion qu'on peut mettre en scène pour votre commerce.</div>
+    </div>
     </div>
   </div>
 </div>

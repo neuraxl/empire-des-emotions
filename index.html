@@ -57,7 +57,7 @@ header{position:sticky;top:0;background:rgba(23,19,16,.92);backdrop-filter:blur(
 .btn:hover{background:var(--gold2)}
 .btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold);margin-left:10px}
 .video-box{max-width:330px;margin:30px auto 0}
-.video-box iframe{width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:14px}
+.video-box iframe,.video-box video{width:100%;aspect-ratio:9/16;border:1px solid var(--line);border-radius:14px;background:#000}
 .video-cap{color:var(--muted);font-size:.88rem;margin-top:8px}
 section{padding:52px 0}
 h2{font-size:1.8rem;color:var(--gold2);margin-bottom:8px}
@@ -134,6 +134,12 @@ form button:hover{background:var(--gold2)}
     <div class="video-box">
       <iframe src="https://www.youtube-nocookie.com/embed/ZqACCsAc_Tc" title="Le savoir-faire du studio — capsule Sav'art" loading="lazy" allowfullscreen></iframe>
       <div class="video-cap">Le savoir-faire du studio, en 40 secondes — une capsule de la série «&nbsp;La couleur du jour&nbsp;».</div>
+    </div>
+    <div class="video-box">
+      <video controls preload="metadata" playsinline poster="demo-hommage-35-ans.jpg">
+        <source src="demo-hommage-35-ans.mp4" type="video/mp4">
+      </video>
+      <div class="video-cap">Démo — Hommage : 35 ans au service du public, en 15 secondes. Dire merci à une femme qui a servi des générations de clients avec le sourire : voilà le genre d'émotion qu'on peut mettre en scène pour votre commerce.</div>
     </div>
   </div>
 </div>
